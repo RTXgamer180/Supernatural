@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castiel | Angel Communication Terminal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="background"></div>
+
+<header>
+    <div class="brand">
+        <span class="angel-icon">✧</span>
+        <div>
+            <h1>ANGEL COMMUNICATION</h1>
+            <p>HEAVENLY NETWORK // EARTH TERMINAL</p>
+        </div>
+    </div>
+
+    <div class="status">
+        <span class="dot"></span>
+        CONNECTED
+    </div>
+</header>
+
+<main>
+
+    <aside class="profile">
+        <div class="portrait">
+            <img src="https://static.wikia.nocookie.net/supernatural/images/3/3e/Castiel_S15.jpg"
+                 alt="Castiel"
+                 onerror="this.style.display='none'; document.querySelector('.portrait-fallback').style.display='flex';">
+
+            <div class="portrait-fallback">C</div>
+        </div>
+
+        <h2>Castiel</h2>
+        <p class="role">ANGEL OF THE LORD</p>
+
+        <div class="profile-divider"></div>
+
+        <div class="info">
+            <span>STATUS</span>
+            <strong><span class="dot"></span> Available</strong>
+        </div>
+
+        <div class="info">
+            <span>LOCATION</span>
+            <strong>Earth</strong>
+        </div>
+
+        <div class="info">
+            <span>SPECIES</span>
+            <strong>Angel</strong>
+        </div>
+
+        <div class="profile-quote">
+            "I found a liquor store."
+            <br><br>
+            "And I drank it."
+        </div>
+
+        <button id="clearChat">RESET CONNECTION</button>
+    </aside>
+
+    <section class="chat">
+
+        <div class="chat-header">
+            <div>
+                <h2>Private Communication</h2>
+                <p>SECURE CHANNEL // UNKNOWN FREQUENCY</p>
+            </div>
+            <span class="encrypted">✧ ENCRYPTED</span>
+        </div>
+
+        <div class="messages" id="messages">
+
+            <div class="date-divider">
+                <span>CONNECTION ESTABLISHED</span>
+            </div>
+
+            <div class="message angel">
+                <div class="avatar">C</div>
+                <div class="bubble">
+                    <span class="sender">CASTIEL</span>
+                    <p>Hello. I am Castiel, an angel of the Lord.</p>
+                    <span class="time">NOW</span>
+                </div>
+            </div>
+
+            <div class="message angel">
+                <div class="avatar">C</div>
+                <div class="bubble">
+                    <span class="sender">CASTIEL</span>
+                    <p>Dean usually handles these things, but I suppose I can make an exception. Who are you?</p>
+                    <span class="time">NOW</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="suggestions">
+            <button data-message="Hey Cas!">Hey Cas!</button>
+            <button data-message="Where are Sam and Dean?">Where are Sam and Dean?</button>
+            <button data-message="Tell me about Heaven">Heaven?</button>
+            <button data-message="Do you like humanity?">Humanity?</button>
+        </div>
+
+        <form class="input-area" id="chatForm">
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Send a message to Castiel..."
+                autocomplete="off"
+                maxlength="500"
+                required
+            >
+            <button type="submit" id="sendButton">➤</button>
+        </form>
+
+        <p class="disclaimer">
+            FAN-MADE CASTIEL SIMULATOR · FICTIONAL RESPONSES · NOT AN OFFICIAL AI
+        </p>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
